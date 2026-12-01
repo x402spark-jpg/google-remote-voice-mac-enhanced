@@ -63,9 +63,13 @@
 
 ## 演示视频
 
-**安装 + 使用教程**（竖屏 · 约 2 分半 · 中文配音 · 真实录屏）：
+**安装 + 使用教程**（竖屏 · 约 2 分半 · 中文配音 · 真实录屏）——点击封面播放：
 
-https://github.com/x402spark-jpg/google-remote-voice-mac-enhanced/raw/main/docs/assets/tutorial.mp4
+<p align="center">
+  <a href="https://github.com/x402spark-jpg/google-remote-voice-mac-enhanced/blob/main/docs/assets/tutorial.mp4">
+    <img src="docs/assets/tutorial-poster.png" alt="安装 + 使用教程视频（点击播放）" width="320">
+  </a>
+</p>
 
 **Motion 美化版**（横屏 · 约 48 秒 · 原生动效精华版）：[`docs/assets/tutorial-motion.mp4`](docs/assets/tutorial-motion.mp4)
 
