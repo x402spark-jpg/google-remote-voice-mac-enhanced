@@ -63,11 +63,11 @@
 
 ## 演示视频
 
-**Motion 美化版**（横屏 · 约 48 秒 · 中文配音 + 原生动效）：
+**安装 + 使用教程**（竖屏 · 约 2 分半 · 中文配音 · 真实录屏）：
 
 https://github.com/x402spark-jpg/google-remote-voice-mac-enhanced/raw/main/docs/assets/tutorial.mp4
 
-**详细安装演示**（竖屏 · 约 2 分半 · 真实录屏）：[`docs/assets/tutorial-detail.mp4`](docs/assets/tutorial-detail.mp4)
+**Motion 美化版**（横屏 · 约 48 秒 · 原生动效精华版）：[`docs/assets/tutorial-motion.mp4`](docs/assets/tutorial-motion.mp4)
 
 > 配合 [一体安装指南](docs/ALLINONE.md) 与 [豆包配置](docs/DOUBAO.md) 即可上手。
 
