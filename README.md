@@ -63,11 +63,11 @@
 
 ## 演示视频
 
-> 🎬 安装与使用演示视频录制中，发布后将嵌入此处。先看 [一体安装指南](docs/ALLINONE.md) 即可上手。
+安装 + 使用全流程教程（约 2 分半，中文配音）：
 
-<!-- VIDEO: 录制完成后在此嵌入，例如：
-[![演示视频](docs/assets/video-cover.png)](https://www.bilibili.com/video/XXXX)
--->
+https://github.com/x402spark-jpg/google-remote-voice-mac-enhanced/raw/main/docs/assets/tutorial.mp4
+
+> 视频文件存于仓库 [`docs/assets/tutorial.mp4`](docs/assets/tutorial.mp4)。配合 [一体安装指南](docs/ALLINONE.md) 与 [豆包配置](docs/DOUBAO.md) 即可上手。
 
 ## 一套配齐：遥控器 + 虚拟麦克风 + 语音输入工具
 
